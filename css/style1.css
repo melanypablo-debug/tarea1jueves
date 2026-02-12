@@ -1,0 +1,22 @@
+body{
+    background-color:rgb(255, 255, 0);
+    margin: 50px ;
+    padding: 30px;
+    border: 10px;
+    border-style: solid;
+}
+p{
+    background-color: beige;
+    padding: 28px;
+    border: 10px;
+    border-style: solid;
+    margin: 40px ;
+
+
+}
+.dos{
+    background-color: antiquewhite;
+    padding: 28px;
+    border: 10px;
+    border-style: solid ;
+}
